@@ -10,7 +10,7 @@ Documentation index.
 
 ## Installation
 ## VCSWVC (combat system)
-### setup
+### [[Setup]]
 ### features
 ## [[Gold Paning]]
 ## Auto treasure hunting
