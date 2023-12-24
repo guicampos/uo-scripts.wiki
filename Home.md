@@ -91,15 +91,32 @@ Add hotkeys.
 
 * Any function marked with a precending '_' shouldn't be called or used alone. They are base functions for the whole system.
 
+* Some features may need aditional setup.
+
 * Feel free to explore all the available functions and features!
 
 - You start adding hotkeys by expanding the scripts area and double-clicking the option 
 to the left.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/5c2acb59-d44e-4694-8598-a886eb925224)
+
 - Then configure it as you wish. Please note the details of the hotkey setup
 
+![image](https://github.com/guicampos/uo-scripts/assets/702055/0f6489b8-02b5-41cb-b86d-e94fdb29dd2e)
+
+
 I use like this: 
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/ab70790f-4bfe-405a-9f45-84f2accf9060)
+
 Configuring dress code
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/c8fd2fab-8599-4ab9-803f-0dcb590c60e1)
+
 - Note that the equipment set must have the same name as the feature section of the 
 script: 
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/d47414da-4810-44cb-bd3c-d72a736a71d2)
+
 - Keep only the first one options checked.
 - Freely add your equipment to the list
