@@ -66,16 +66,29 @@ You will notice that no other action is required. The script will handle every a
 - empty and processes the pan results
 - Cast the mark spell, etching the coordinates on the rune and storing the rune on the selected runebook.
 
-Once the spot is fully searched (according to the shard rules), or a large nugget is found, the script will automatically reorganize and store the findings and stop, so you can move to another spot to continue searching.
+The script will stop so you can move to another location if: 
+- A large nugget is found (because we're searching for larges, not paning all the nuggets)
+- A medium nugget is found (becase when there is a medium will never have a large one)
+- The spot is already marked on that book as a large spot
+- There is nothing to pan anymore
 
-Once you have a runebook full of Large Nuggets spots, rename it mandatorily to '**Large Nuggets X**', where X is the number of Large Nuggets books you have.
+Once the spot is fully searched, the script will automatically reorganize and store the findings and stop, so you can move to another spot to continue searching.
+
+Once you have a runebook full of Large Nuggets spots, rename it **mandatorily **to '_**Large Nuggets X**_', where X is the number of Large Nuggets books you have.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/aaf46052-03f7-4f1e-97bf-0c397cd8b798)
 
-This will be mandatory to the next activity.
+* This is mandatory to the next activity.
 
+![image](https://github.com/guicampos/uo-scripts/assets/702055/98d66acc-a13b-4de1-90c6-03e7910bd47b)
+
+(a full runebook with the coordinates annotated on the rune name)
 
 ## 2nd activity - Paning Runebook Travel
+
+The hard part of the work was left behind on the first activity, where you had to walk a lot to find your Large Nuggets spot. But your work will be rewarded now.
+
+To pan your marked spots  
 
 
 
