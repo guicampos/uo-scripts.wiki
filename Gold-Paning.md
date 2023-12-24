@@ -39,7 +39,7 @@ Prerequisites:
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/4ca9d23a-362c-4bf1-af25-dba04fd4cd1b)
 
-**7. You must check and confirm every variable in the script, specially those at '**// YOU MUST CHANGE THOSE**' section.**
+**7. You must check and confirm every variable in the script, specially those at ```// YOU MUST CHANGE THOSE``` section.**
 
 
 
