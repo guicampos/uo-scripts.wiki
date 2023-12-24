@@ -52,7 +52,12 @@ When all the prerequisites are checked and passing, all you have to do is stand 
 
 The first (and only) thing you should provide the script is targeting a valid runebook, with at least one rune spot left.
 
+![image](https://github.com/guicampos/uo-scripts/assets/702055/4c4d4ddb-7a8b-48c1-a835-d9dfd9b9b8e8)
+
+And wait and follow the messages on the screen.
+
 You will notice that no other action is required. The script will handle every action needed to:
+
 - Mark with fake graphics all valid water spots reachable by you
 - Take a gold pan from out of the pan key
 - Dress your paning clothes set
@@ -63,6 +68,14 @@ You will notice that no other action is required. The script will handle every a
 
 Once the spot is fully searched (according to the shard rules), or a large nugget is found, the script will automatically reorganize and store the findings and stop, so you can move to another spot to continue searching.
 
+Once you have a runebook full of Large Nuggets spots, rename it mandatorily to '**Large Nuggets X**', where X is the number of Large Nuggets books you have.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/aaf46052-03f7-4f1e-97bf-0c397cd8b798)
+
+This will be mandatory to the next activity.
+
+
+## 2nd activity - Paning Runebook Travel
 
 
 
