@@ -43,7 +43,7 @@ Here is a simple but effective how-to.
 
 **8. You must check and confirm every variable in the script, specially those at ```// YOU MUST CHANGE THOSE``` section.**
 
-
+**Start searching for spots**
 
 
 
