@@ -1,24 +1,105 @@
-# Velland's Full System for UOEvolution
+# VELLAND'S COMBAT SYSTEM  WITH VOICE COMMANDS
 
-including Velland's Combat System With Voice Commands
+INSTALLATION AND SETUP for UO evolution Shard - 2023
 
-ALWAYS FOLLOW THE SHARD'S RULES!
-DO NOT AFK MACRO!
+By Velland (Discord guicampos)
 
-Documentation index.
+About the system: 
+
+Autocombat: 
+- Velland's Foundry Mark: You can add some new features without the need to code!
+- Intelligent system startup, suspension and shutdown 
+- World save pauses
+- Easy to use voice commands to toggle any individual feature
+- Graphical DPS counter
+- Graphical System Status and feature toggle
+- 4 combat modes with auto dress and configurable ability attack
+ - Auto combat mode included!
+- 6 intelligent auto casting spells, with collision protection and timed semaphores pre-configured for sampire spells/fighting style
+ - Consecrate Weapon, Divine Fury, Enemy of one, Confidence, Evasion, Counter Attack
+- Visual timers for every spell delay
+- Auto bandage self (for poison and health limit)
+- Auto honor
+- Auto get gold from the ground
+- Auto Triple Slash
+- Auto looter for jewelry
+- Reload Command 
+
+Full Framework 
+- +100 functions included so you can write your own scripts.
+
+Other Modules
+- Easy tame animals
+- Pet mode 
+- Parallel Auto Bandage friends
+- Poor Man's Master Key
+- Advanced [[Paning System | Gold Paning]] with Spot Marker and Auto Pan
+- Auto Treasure hunting 
 
 
-## Installation
-## VCSWVC (combat system)
-### [[Setup]]
-### features
-## [[Gold Paning]]
-## Auto treasure hunting
-## Automations
-## beekeeping
-## bots
-## contracts
-## auto taming
-## experimental
-## Framework documentation
+## Easy Setup
+- Open your Orion and configure as below.
 
+![image](https://github.com/guicampos/uo-scripts/assets/702055/ea0d684b-b9ac-46a5-afaa-d5bed604d396)
+
+Profile configuration
+
+Red and Greens are required to be the same as shown. Yellows and unmarked can be altered 
+as you wish.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/52d0d6e8-e2d4-4fbf-8b60-64ed6cf514c8)
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/0b23b22c-8b89-46cc-b9a0-ae43f2290d1b)
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/d8f0a783-60f8-43e4-8530-8044fe59117e)
+
+
+1 – Open or reopen Orion and check your new configurations.
+
+
+## Pet and Friend list
+Create an ignore list called ‘my_pet_list’. Add each of your pets you want to heal to the list.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/89c87c07-1d17-4e4f-b4fd-47f0eb977b98)
+
+
+Add your friends to the friends list. **Only friends inside the list will be healed**
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/4067a945-34e9-466b-b438-8ce862d0bacf)
+**_Note: Do not rely on the guild tag part. It is not passed to the script._**
+
+## Velland's Combat System With Voice Commands Install
+
+1 – Choose a folder inside your computer and unpack all the files.
+2 – Open the script tab
+2.1 – select ‘Scripts from folder’ tab, click on the folder icon and select the folder where you 
+placed your scripts files.
+3 – Select the main.oajs file from Orion’s list of scripts
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/493612cc-4322-4fb4-90cb-6f0bf1c8cf8f)
+
+9 – When you’re done, hit the green round button at the top of the script to reload all libraries.
+![image](https://github.com/guicampos/uo-scripts/assets/702055/a7db45d2-02c3-4acb-ac10-0ce9a5eaa620)
+
+10 – You should be seeing all available functions and loops in the handling list. You can startup 
+your copy of the system by running ‘system_intialization’ function.
+Add hotkeys.
+
+* For the Velland's Combat System With Voice Commands, all you need is one hotkey calling 
+‘system_initialization’ function and another one calling ‘haltAllScripts’. 
+![image](https://github.com/guicampos/uo-scripts/assets/702055/95c96cd7-d2b4-443a-a295-40bd9f164c3a)
+
+* Any function marked with a precending '_' shouldn't be called or used alone. They are base functions for the whole system.
+
+* Feel free to explore all the available functions and features!
+
+- You start adding hotkeys by expanding the scripts area and double-clicking the option 
+to the left.
+- Then configure it as you wish. Please note the details of the hotkey setup
+
+I use like this: 
+Configuring dress code
+- Note that the equipment set must have the same name as the feature section of the 
+script: 
+- Keep only the first one options checked.
+- Freely add your equipment to the list
