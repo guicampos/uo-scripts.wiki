@@ -8,5 +8,9 @@ This is a system that makes it possible to greatly assist in marking the locatio
 
 This system is divided into 2 activities. The '**Search for new spot**' activity and the '**Paning Runebook Travel**' activity, and they both need to be executed separated.
 
-This system used 
+This system reads the coordinates of the spot to be paned written on each 
+
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/98d66acc-a13b-4de1-90c6-03e7910bd47b)
+
 
