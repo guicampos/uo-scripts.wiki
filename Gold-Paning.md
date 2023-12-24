@@ -15,9 +15,8 @@ To be accurate, this system reads the coordinates of the spot with Large Gold Nu
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/98d66acc-a13b-4de1-90c6-03e7910bd47b)
 
-(example of a runebook used for this system)
+(example of a runebook used for this system. Every spot has a X, Y, Z, Graphic coordinate to guide the system to pan the exact location of a Large Nugget spot)
 
-Here is a simple but effective how-to.
 
 **Prerequisites: **
 
@@ -41,9 +40,29 @@ Here is a simple but effective how-to.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/4ca9d23a-362c-4bf1-af25-dba04fd4cd1b)
 
-**8. You must check and confirm every variable in the script, specially those at ```// YOU MUST CHANGE THOSE``` section.**
+**8. You must check and confirm every variable in the script, specially those at // YOU MUST CHANGE THOSE section.**
 
 **Start searching for spots**
+
+The **1st activity - Search for new spot** is done by manually calling the function ```paning_search_new_spot```. You can create a shortcut button in your ingame screen by clicking on the 'Create fast call gump' button on the handling panel.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/6073362a-dc23-4776-b654-dc85161127f8)
+
+When all the prerequisites are checked and passing, all you have to do is stand at the closest point of a valid paning spot (check UOEvo documetation) and use the ```paning_search_new_spot``` button to start searching the near spots for large nuggets.
+
+The first (and only) thing you should provide the script is targeting a valid runebook, with at least one rune spot left.
+
+You will notice that no other action is required. The script will handle every action needed to:
+- Mark with fake graphics all valid water spots reachable by you
+- Take a gold pan from out of the pan key
+- Dress your paning clothes set
+- Use the gold pan and target a valid pan spot
+- wait for the paning complete
+- empty and processes the pan results
+- Cast the mark spell, etching the coordinates on the rune and storing the rune on the selected runebook.
+
+Once the spot is fully searched (according to the shard rules), or a large nugget is found, the script will automatically reorganize and store the findings and stop, so you can move to another spot to continue searching.
+
 
 
 
