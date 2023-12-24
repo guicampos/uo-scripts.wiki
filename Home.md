@@ -12,7 +12,7 @@ Documentation index.
 ## VCSWVC (combat system)
 ### setup
 ### features
-## [Gold Paning](Gold Paning)
+## [[Gold Paning]]
 ## Auto treasure hunting
 ## Automations
 ## beekeeping
