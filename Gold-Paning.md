@@ -86,7 +86,7 @@ Once you have a runebook full of Large Nuggets spots, rename it **mandatorily **
 
 ## 2nd activity - Paning Runebook Travel
 
-The hard part of the work was left behind on the first activity, where you had to walk a lot to find your Large Nuggets spot. But your work will be rewarded now.
+Now that you have walked a lot to find your spots with large nuggets, it's time to harvest them. This system uses the function 
 
 To pan your marked spots  
 
