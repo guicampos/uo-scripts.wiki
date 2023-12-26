@@ -1,5 +1,3 @@
-# Gold Paning
-
 > _**DISCLAIMER**_: "_**Please no unattended crafting, fishing, panning, resource gathering or killing mobs afk for ANY reason. If you are caught afk macroing resources, you will lose all gains and gear, zero tolerance policy.**_" 
 
 > _**I DO NOT SUPPORT NOR ENCOURAGE AFK MACROING. ALWAYS FOLLOW THE SHARD RULES.**_
@@ -9,7 +7,7 @@ This is a system that makes it possible to greatly assist in marking the locatio
 This system is divided into 2 activities. The '**Search for new spot**' activity and the '**Paning Runebook Travel**' activity, and they both need to be executed separated.
 
 
-## 1st activity - Search for new spot
+# 1st activity - Search for new spot
 
 To be accurate, this system reads the coordinates of the spot with Large Gold Nugget being paned written on each item of a runebook. So, if you've have any paning runebook before, you'll need to remark all your spots using this **1st activity - Search for new spot** before using the Runebook paning.
 
@@ -18,7 +16,7 @@ To be accurate, this system reads the coordinates of the spot with Large Gold Nu
 (example of a runebook used for this system. Every spot has a X, Y, Z, Graphic coordinate to guide the system to pan the exact location of a Large Nugget spot)
 
 
-**Prerequisites: **
+## Prerequisites: 
 
 1. You must have THIS pan storage (Graphic ID 0x09D7) with several Gold Pans stored inside it. 
 
@@ -42,7 +40,7 @@ To be accurate, this system reads the coordinates of the spot with Large Gold Nu
 
 **8. You must check and confirm every variable in the script, specially those at // YOU MUST CHANGE THOSE section.**
 
-**Start searching for spots**
+## Usage
 
 The **1st activity - Search for new spot** is done by manually calling the function ```paning_search_new_spot```. You can create a shortcut button in your ingame screen by clicking on the 'Create fast call gump' button on the handling panel.
 
@@ -84,41 +82,20 @@ Once you have a runebook full of Large Nuggets spots, rename it **mandatorily **
 
 (a full runebook with the coordinates annotated on the rune name)
 
-## 2nd activity - Paning Runebook Travel
+### Function call
 
-Now that you have walked a lot to find your spots with large nuggets, it's time to harvest them. This system uses the function 
+`paning_search_new_spot(waterTilesRange)`
 
-To pan your marked spots  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Technical Documentation
-
----
-
-## `paning_search_new_spot(waterTilesRange)`
-
-## Description
+### Description
 This function searches for new pan spots in water tiles and marks them in a runebook. It is designed for use in Ultima Online (UO) scripting using the Orion UO client.
 
-## Parameters
+### Parameters
 - `waterTilesRange` (number): The range (in tiles) for searching water tiles.
 
-## Returns
+### Returns
 - `boolean`: Returns `true` if successful, indicating that all spots have been analyzed and marked, or `false` otherwise.
 
-## Function Flow
+### Function Flow
 1. Initializes AFK check and world saves loop.
 2. Checks the availability of pan spots in the runebook.
 3. Validates the runebook.
@@ -133,21 +110,22 @@ This function searches for new pan spots in water tiles and marks them in a rune
     - Clears MiBs
     - Prints a message indicating that all spots have been analyzed.
 
-## Exceptions
+### Exceptions
 - Throws an error if the runebook gump is not found.
 
-## Example Usage
+### Example Usage
 ```javascript
 paning_search_new_spot(10); // Example usage with a waterTilesRange of 10
 ```
 
----
+# 2nd activity - Paning Runebook Travel
 
-Certainly! Below is the descriptive technical documentation for the provided JavaScript function:
+Now that you have walked a lot to find your spots with large nuggets, it's time to harvest them. This system uses the function 
 
----
+To pan your marked spots  
 
-# `paning_runebook_travel()`
+## Function Call
+`paning_runebook_travel()`
 
 ## Description
 This function automates the process of panning for large nuggets in Ultima Online (UO) using runebooks. It performs the following steps:
@@ -183,4 +161,3 @@ paning_runebook_travel();
 
 ## Exceptions
 - Throws an error if no runebooks are available or if no valid paning books are found.
-
