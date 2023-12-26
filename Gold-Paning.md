@@ -82,6 +82,8 @@ Once you have a runebook full of Large Nuggets spots, rename it **mandatorily **
 
 (a full runebook with the coordinates annotated on the rune name)
 
+## API REFERENCE
+
 ### Function call
 
 `paning_search_new_spot(waterTilesRange)`
@@ -124,10 +126,12 @@ Now that you have walked a lot to find your spots with large nuggets, it's time 
 
 To pan your marked spots  
 
-## Function Call
+## API REFERENCE
+
+### Function Call
 `paning_runebook_travel()`
 
-## Description
+### Description
 This function automates the process of panning for large nuggets in Ultima Online (UO) using runebooks. It performs the following steps:
 
 1. Retrieves available runebooks.
@@ -138,12 +142,12 @@ This function automates the process of panning for large nuggets in Ultima Onlin
 6. Performs cleanup actions after analyzing all spots.
 7. Returns home using a recall macro.
 
-## Usage
+### Usage
 ```javascript
 paning_runebook_travel();
 ```
 
-## Details
+### Details
 1. Initializes AFK check and world saves loop.
 2. Retrieves all runebooks.
 3. Filters out runebooks containing large nugget spots.
@@ -159,5 +163,5 @@ paning_runebook_travel();
     - Prints a message indicating that all books have been panned.
     - Returns home using a recall macro.
 
-## Exceptions
+### Exceptions
 - Throws an error if no runebooks are available or if no valid paning books are found.
