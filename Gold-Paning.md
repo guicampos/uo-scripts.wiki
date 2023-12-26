@@ -120,11 +120,16 @@ This function searches for new pan spots in water tiles and marks them in a rune
 paning_search_new_spot(10); // Example usage with a waterTilesRange of 10
 ```
 
+---
+
 # 2nd activity - Paning Runebook Travel
 
 Now that you have walked a lot to find your spots with large nuggets, it's time to harvest them. This system uses the function 
 
 To pan your marked spots  
+
+## Prerequisites
+## Usage
 
 ## API REFERENCE
 
@@ -165,3 +170,4 @@ paning_runebook_travel();
 
 ### Exceptions
 - Throws an error if no runebooks are available or if no valid paning books are found.
+
