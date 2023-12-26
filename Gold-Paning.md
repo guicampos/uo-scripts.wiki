@@ -97,3 +97,90 @@ To pan your marked spots
 
 
 
+
+
+
+
+
+
+# Technical Documentation
+
+---
+
+## `paning_search_new_spot(waterTilesRange)`
+
+## Description
+This function searches for new pan spots in water tiles and marks them in a runebook. It is designed for use in Ultima Online (UO) scripting using the Orion UO client.
+
+## Parameters
+- `waterTilesRange` (number): The range (in tiles) for searching water tiles.
+
+## Returns
+- `boolean`: Returns `true` if successful, indicating that all spots have been analyzed and marked, or `false` otherwise.
+
+## Function Flow
+1. Initializes AFK check and world saves loop.
+2. Checks the availability of pan spots in the runebook.
+3. Validates the runebook.
+4. Closes the runebook gump.
+5. Removes duplicate water tiles within the specified range.
+6. Marks all water tiles on the map.
+7. Searches for large pan spots and marks them in the runebook.
+8. Skips medium pan spots (since they won't have large spots nearby).
+9. Performs additional actions after analyzing all spots:
+    - Trashes loot.
+    - Fills a gold key.
+    - Clears MiBs
+    - Prints a message indicating that all spots have been analyzed.
+
+## Exceptions
+- Throws an error if the runebook gump is not found.
+
+## Example Usage
+```javascript
+paning_search_new_spot(10); // Example usage with a waterTilesRange of 10
+```
+
+---
+
+Certainly! Below is the descriptive technical documentation for the provided JavaScript function:
+
+---
+
+# `paning_runebook_travel()`
+
+## Description
+This function automates the process of panning for large nuggets in Ultima Online (UO) using runebooks. It performs the following steps:
+
+1. Retrieves available runebooks.
+2. Filters out runebooks containing large nugget spots.
+3. Opens each valid runebook.
+4. Reads the positions of pan spots from the runebook.
+5. Recalls to each spot and pans for large nuggets.
+6. Performs cleanup actions after analyzing all spots.
+7. Returns home using a recall macro.
+
+## Usage
+```javascript
+paning_runebook_travel();
+```
+
+## Details
+1. Initializes AFK check and world saves loop.
+2. Retrieves all runebooks.
+3. Filters out runebooks containing large nugget spots.
+4. For each valid runebook:
+    - Opens the runebook.
+    - Reads the positions of pan spots.
+    - Recalls to each spot.
+    - Pans for large nuggets.
+5. After analyzing all spots:
+    - Trashes loot.
+    - Fills a gold key.
+    - Clears MiBs
+    - Prints a message indicating that all books have been panned.
+    - Returns home using a recall macro.
+
+## Exceptions
+- Throws an error if no runebooks are available or if no valid paning books are found.
+
