@@ -30,15 +30,11 @@ To be accurate, this system reads the coordinates of the spot with Large Gold Nu
 
 5. You must have a treasure key inside your backpack.
 
-6. You must have to setup a dress agent called 'Paning' in your dress agent. Set it up with fishing gear to have at least 200 fishing.
+6. You must have a dress agent called 'Paning' in your dress agent. Set it up with fishing gear to have at least 200 fishing.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/bbc13a68-00d0-4b91-8f74-1d6605e6c64f)
 
-7. You must have a recorded macro called 'gohome' that recalls to your house, or any safe place.
-
-![image](https://github.com/guicampos/uo-scripts/assets/702055/4ca9d23a-362c-4bf1-af25-dba04fd4cd1b)
-
-**8. You must check and confirm every variable in the script, specially those at // YOU MUST CHANGE THOSE section.**
+**7. You must check and confirm every variable in the script, specially those at // YOU MUST CHANGE THOSE section.**
 
 ## Usage
 
@@ -124,12 +120,35 @@ paning_search_new_spot(10); // Example usage with a waterTilesRange of 10
 
 # 2nd activity - Paning Runebook Travel
 
-Now that you have walked a lot to find your spots with large nuggets, it's time to harvest them. This system uses the function 
+Now that you have walked a lot to find your spots with large nuggets, it's time to harvest them. 
 
-To pan your marked spots  
+This activity uses the function `paning_runebook_travel()` to read runebook with the **default name Large Nuggets #** and recall (sacred journey actually) serially to the spot locations written marked in the book. Then it uses the written coordinates to pinpoint the large nugget spot.
+
 
 ## Prerequisites
+
+1. You must have THIS pan storage (Graphic ID 0x09D7) with several Gold Pans stored inside it. 
+
+2. You must have a bank crystal inside your backpack.
+
+3. You must have at least one runebook with large spots found by the 1st activity.
+
+4. You must have a treasure key inside your backpack.
+
+5. You must setup a dress agent called 'Paning' in your dress agent. Set it up with fishing gear to have at least 200 fishing.
+
+6. You must have a recorded macro called 'gohome' that recalls to your house, or any safe place.
+
+**7. You must check and confirm every variable in the script, specially those at // YOU MUST CHANGE THOSE section.**
+
 ## Usage
+
+The usage is fairly simple. Just stand on a safe place and call the `paning_runebook_travel()` function and watch the system working for you.
+
+"_**Please no unattended crafting, fishing, panning, resource gathering or killing mobs afk for ANY reason. If you are caught afk macroing resources, you will lose all gains and gear, zero tolerance policy.**_" 
+
+> _**I DO NOT SUPPORT NOR ENCOURAGE AFK MACROING. ALWAYS FOLLOW THE SHARD RULES.**_
+
 
 ## API REFERENCE
 
