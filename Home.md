@@ -8,7 +8,7 @@ About the system:
 
 ## Autocombat: 
 - [[Easy to install! | vcswvc#install]]
-- [[Velland's Foundry Mark | vcswvc#configuration]] - You can add some new features without the need to code!
+- [[Velland's Foundry Mark | vcswvc#customization]] - You can add some new features without the need to code!
 - [[Intelligent system startup | vcswvc#hotkeys]], suspension and shutdown 
 - World save pauses
 - Easy to use ingame voice commands to toggle any individual feature 
