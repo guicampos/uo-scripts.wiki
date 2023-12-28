@@ -29,13 +29,15 @@ Full Framework
 - +100 functions included so you can write your own scripts.
 
 Other Modules
-- Easy tame animals
+- Advanced [[Panning System | Gold Panning]] with Spot Marker and Auto Pan
+- Advanced [[Auto Treasure hunting | Treasure hunting]]
 - Pet mode 
+- Easy tame animals
+- Market Scrapper
+- Collections System
+- In game to discord bot
 - Parallel Auto Bandage friends
 - Poor Man's Master Key
-- Advanced [[Paning System | Gold Paning]] with Spot Marker and Auto Pan
-- Auto Treasure hunting 
-
 
 ## Easy Setup
 1. Open your Orion and configure as below.
