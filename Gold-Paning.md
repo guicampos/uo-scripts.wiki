@@ -190,3 +190,9 @@ paning_runebook_travel();
 ### Exceptions
 - Throws an error if no runebooks are available or if no valid paning books are found.
 
+
+# Multiple Books
+
+This system was made with the intention of allowing several rune books to be run serially, that is, when the system finishes recalling the series of 16 spots from one book, another book is automatically loaded and processed in its entirety.
+
+For this to be possible, simply have several books marked by the first activity (so that they have the X, Y, Z and graphic coordinates registered) and that all books have the pattern Large Nuggets #, where # is a numeric sequential number as their name. for each book you have.
