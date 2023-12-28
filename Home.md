@@ -6,7 +6,7 @@ By Velland (Discord guicampos)
 
 About the system: 
 
-Autocombat: 
+## Autocombat: 
 - Velland's Foundry Mark: You can add some new features without the need to code!
 - Intelligent system startup, suspension and shutdown 
 - World save pauses
@@ -25,10 +25,10 @@ Autocombat:
 - Auto looter for jewelry
 - Reload Command 
 
-Full Framework 
+## Full Framework 
 - +100 functions included so you can write your own scripts.
 
-Other Modules
+## Other Modules
 - Advanced [[Panning System | Gold Panning]] with Spot Marker and Auto Pan
 - Advanced [[Auto Treasure hunting | Treasure hunting]] with 
 - Pet mode 
@@ -39,12 +39,12 @@ Other Modules
 - Parallel Auto Bandage friends
 - Poor Man's Master Key
 
-## Easy Setup
+### Easy Setup
 1. Open your Orion and configure as below.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/ea0d684b-b9ac-46a5-afaa-d5bed604d396)
 
-Profile configuration
+**Profile configuration**
 
 > Red and Greens are required to be the same as shown. Yellows and unmarked can be altered as you wish.
 
@@ -58,7 +58,7 @@ Profile configuration
 2. Open or reopen Orion and check your new configurations.
 
 
-## Pet and Friend list
+### Pet and Friend list
 Create an ignore list called ‘my_pet_list’. Add each of your pets you want to heal to the list.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/89c87c07-1d17-4e4f-b4fd-47f0eb977b98)
@@ -70,7 +70,7 @@ Add your friends to the friends list. **Only friends inside the list will be hea
 
 > Note: Do not rely on the guild tag part. It is not passed to the script
 
-## Velland's Combat System With Voice Commands Install
+### Velland's Combat System With Voice Commands Install
 
 1. Choose a folder inside your computer and unpack all the files.
 2. Open the script tab
@@ -114,7 +114,7 @@ to the left.
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/0f6489b8-02b5-41cb-b86d-e94fdb29dd2e)
 
 
-I use like this: 
+**I use it like this: **
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/ab70790f-4bfe-405a-9f45-84f2accf9060)
 
