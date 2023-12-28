@@ -30,7 +30,7 @@ Full Framework
 
 Other Modules
 - Advanced [[Panning System | Gold Panning]] with Spot Marker and Auto Pan
-- Advanced [[Auto Treasure hunting | Treasure hunting]]
+- Advanced [[Auto Treasure hunting | Treasure hunting]] with 
 - Pet mode 
 - Easy tame animals
 - Market Scrapper
