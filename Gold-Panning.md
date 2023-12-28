@@ -4,12 +4,12 @@
 
 This is a system that makes it possible to greatly assist in marking the locations of large gold nuggets and the complete automation of the gold mining activity, just as other activities are easily macroed, such as fishing and mining. However, as already warned, _**I DO NOT SUPPORT NOR ENCOURAGE AFK MACROING**_.
 
-This system is divided into 2 activities. The '**Search for new spot**' activity and the '**Paning Runebook Travel**' activity, and they both need to be executed separated.
+This system is divided into 2 activities. The '**Search for new spot**' activity and the '**panning Runebook Travel**' activity, and they both need to be executed separated.
 
 
 # 1st activity - Search for new spot
 
-To be accurate, this system reads the coordinates of the spot with Large Gold Nugget being paned written on each item of a runebook. So, if you've have any paning runebook before, you'll need to remark all your spots using this **1st activity - Search for new spot** before using the Runebook paning.
+To be accurate, this system reads the coordinates of the spot with Large Gold Nugget being paned written on each item of a runebook. So, if you've have any panning runebook before, you'll need to remark all your spots using this **1st activity - Search for new spot** before using the Runebook panning.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/98d66acc-a13b-4de1-90c6-03e7910bd47b)
 
@@ -30,7 +30,7 @@ To be accurate, this system reads the coordinates of the spot with Large Gold Nu
 
 5. You must have a treasure key inside your backpack.
 
-6. You must have a dress agent called 'Paning' in your dress agent. Set it up with fishing gear to have at least 200 fishing.
+6. You must have a dress agent called 'panning' in your dress agent. Set it up with fishing gear to have at least 200 fishing.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/bbc13a68-00d0-4b91-8f74-1d6605e6c64f)
 
@@ -38,11 +38,11 @@ To be accurate, this system reads the coordinates of the spot with Large Gold Nu
 
 ## Usage
 
-The **1st activity - Search for new spot** is done by manually calling the function ```paning_search_new_spot```. You can create a shortcut button in your ingame screen by clicking on the 'Create fast call gump' button on the handling panel.
+The **1st activity - Search for new spot** is done by manually calling the function ```panning_search_new_spot```. You can create a shortcut button in your ingame screen by clicking on the 'Create fast call gump' button on the handling panel.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/6073362a-dc23-4776-b654-dc85161127f8)
 
-When all the prerequisites are checked and passing, all you have to do is stand at the closest point of a valid paning spot (check UOEvo documetation) and use the ```paning_search_new_spot``` button to start searching the near spots for large nuggets.
+When all the prerequisites are checked and passing, all you have to do is stand at the closest point of a valid panning spot (check UOEvo documetation) and use the ```panning_search_new_spot``` button to start searching the near spots for large nuggets.
 
 The first (and only) thing you should provide the script is targeting a valid runebook, with at least one rune spot left.
 
@@ -54,14 +54,14 @@ You will notice that no other action is required. The script will handle every a
 
 - Mark with fake graphics all valid water spots reachable by you
 - Take a gold pan from out of the pan key
-- Dress your paning clothes set
+- Dress your panning clothes set
 - Use the gold pan and target a valid pan spot
-- wait for the paning complete
+- wait for the panning complete
 - empty and processes the pan results
 - Cast the mark spell, etching the coordinates on the rune and storing the rune on the selected runebook.
 
 The script will stop so you can move to another location if: 
-- A large nugget is found (because we're searching for larges, not paning all the nuggets)
+- A large nugget is found (because we're searching for larges, not panning all the nuggets)
 - A medium nugget is found (becase when there is a medium will never have a large one)
 - The spot is already marked on that book as a large spot
 - There is nothing to pan anymore
@@ -82,7 +82,7 @@ Once you have a runebook full of Large Nuggets spots, rename it **mandatorily **
 
 ### Function call
 
-`paning_search_new_spot(waterTilesRange)`
+`panning_search_new_spot(waterTilesRange)`
 
 ### Description
 This function searches for new pan spots in water tiles and marks them in a runebook. It is designed for use in Ultima Online (UO) scripting using the Orion UO client.
@@ -113,16 +113,16 @@ This function searches for new pan spots in water tiles and marks them in a rune
 
 ### Example Usage
 ```javascript
-paning_search_new_spot(10); // Example usage with a waterTilesRange of 10
+panning_search_new_spot(10); // Example usage with a waterTilesRange of 10
 ```
 
 ---
 
-# 2nd activity - Paning Runebook Travel
+# 2nd activity - panning Runebook Travel
 
 Now that you have walked a lot to find your spots with large nuggets, it's time to harvest them. 
 
-This activity uses the function `paning_runebook_travel()` to read runebook with the **default name Large Nuggets #** and recall (sacred journey actually) serially to the spot locations written marked in the book. Then it uses the written coordinates to pinpoint the large nugget spot.
+This activity uses the function `panning_runebook_travel()` to read runebook with the **default name Large Nuggets #** and recall (sacred journey actually) serially to the spot locations written marked in the book. Then it uses the written coordinates to pinpoint the large nugget spot.
 
 
 ## Prerequisites
@@ -135,7 +135,7 @@ This activity uses the function `paning_runebook_travel()` to read runebook with
 
 4. You must have a treasure key inside your backpack.
 
-5. You must setup a dress agent called 'Paning' in your dress agent. Set it up with fishing gear to have at least 200 fishing.
+5. You must setup a dress agent called 'panning' in your dress agent. Set it up with fishing gear to have at least 200 fishing.
 
 6. You must have a recorded macro called 'gohome' that recalls to your house, or any safe place.
 
@@ -143,7 +143,7 @@ This activity uses the function `paning_runebook_travel()` to read runebook with
 
 ## Usage
 
-The usage is fairly simple. Just stand on a safe place and call the `paning_runebook_travel()` function and watch the system working for you.
+The usage is fairly simple. Just stand on a safe place and call the `panning_runebook_travel()` function and watch the system working for you.
 
 "_**Please no unattended crafting, fishing, panning, resource gathering or killing mobs afk for ANY reason. If you are caught afk macroing resources, you will lose all gains and gear, zero tolerance policy.**_" 
 
@@ -153,7 +153,7 @@ The usage is fairly simple. Just stand on a safe place and call the `paning_rune
 ## API REFERENCE
 
 ### Function Call
-`paning_runebook_travel()`
+`panning_runebook_travel()`
 
 ### Description
 This function automates the process of panning for large nuggets in Ultima Online (UO) using runebooks. It performs the following steps:
@@ -168,7 +168,7 @@ This function automates the process of panning for large nuggets in Ultima Onlin
 
 ### Usage
 ```javascript
-paning_runebook_travel();
+panning_runebook_travel();
 ```
 
 ### Details
@@ -188,7 +188,7 @@ paning_runebook_travel();
     - Returns home using a recall macro.
 
 ### Exceptions
-- Throws an error if no runebooks are available or if no valid paning books are found.
+- Throws an error if no runebooks are available or if no valid panning books are found.
 
 
 # Multiple Books
