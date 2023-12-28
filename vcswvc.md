@@ -99,4 +99,6 @@ Implemented combat modes (see the ```features``` variable at the vcswvc.oajs fil
 
 - Add your equipment to the list.
 
-## Customization (TBD)
+## Customization 
+
+(TBD)
