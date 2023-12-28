@@ -1,7 +1,5 @@
 # VELLAND'S COMBAT SYSTEM  WITH VOICE COMMANDS
 
-## Easy Setup
-
 ## Install
 
 1. Choose a folder inside your computer and unpack all the files.
@@ -23,11 +21,12 @@
 
 8. All system's features are handled by a single starter called '_**system_initialization**_'. Start this function to make the full system run. To stop the system, you must call '_**haltAllScripts**_' function.
 
+## Easy Setup
 1. Open your Orion and configure as below.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/ea0d684b-b9ac-46a5-afaa-d5bed604d396)
 
-### Profile configuration
+**Profile configuration**
 
 > Red and Greens are required to be the same as shown. Yellows and unmarked can be altered as you wish.
 
@@ -40,7 +39,7 @@
 
 2. Open or reopen Orion and check your new configurations.
 
-## Pet and Friend list
+## Lists setups
 Create an ignore list called ‘my_pet_list’. Add each of your pets you want to heal to the list.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/89c87c07-1d17-4e4f-b4fd-47f0eb977b98)
@@ -52,8 +51,7 @@ Add your friends to the friends list. **Only friends inside the list will be hea
 > Note: Do not rely on the guild tag part. It is not passed to the script
 
 
-
-### Adding hotkeys.
+## Hotkeys
 
 * For the Velland's Combat System With Voice Commands, all you need is one hotkey calling 
 ‘_**system_initialization**_’ function and another one calling ‘_**haltAllScripts**_’. 
@@ -80,7 +78,7 @@ to the left.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/ab70790f-4bfe-405a-9f45-84f2accf9060)
 
-### Configuring dress code
+## Configuring dress code
 
 VCSWVC can switch your items set to adapt to your fighting style, based on your combat mode.
 
