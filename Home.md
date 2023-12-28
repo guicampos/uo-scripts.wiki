@@ -1,4 +1,4 @@
-# VELLAND'S COMBAT SYSTEM  WITH VOICE COMMANDS
+# [[VELLAND'S COMBAT SYSTEM  WITH VOICE COMMANDS | vcswvc]]
 
 INSTALLATION AND SETUP for UO evolution Shard - 2023
 
@@ -7,10 +7,11 @@ By Velland (Discord guicampos)
 About the system: 
 
 ## Autocombat: 
-- Velland's Foundry Mark: You can add some new features without the need to code!
-- Intelligent system startup, suspension and shutdown 
+- [[Easy to install! | vcswvc#install]]
+- [[Velland's Foundry Mark | vcswvc#configuration]] - You can add some new features without the need to code!
+- [[Intelligent system startup | vcswvc#shortcuts]], suspension and shutdown 
 - World save pauses
-- Easy to use ingame voice commands to toggle any individual feature
+- Easy to use ingame voice commands to toggle any individual feature 
 - Graphical DPS counter
 - Graphical System Status and feature toggle
 - 4 combat modes with auto dress and configurable ability attack
@@ -59,12 +60,10 @@ About the system:
 
 2. Open or reopen Orion and check your new configurations.
 
-
 ### Pet and Friend list
 Create an ignore list called ‘my_pet_list’. Add each of your pets you want to heal to the list.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/89c87c07-1d17-4e4f-b4fd-47f0eb977b98)
-
 
 Add your friends to the friends list. **Only friends inside the list will be healed**
 
@@ -120,7 +119,7 @@ to the left.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/ab70790f-4bfe-405a-9f45-84f2accf9060)
 
-## Configuring dress code
+### Configuring dress code
 
 VCSWVC can switch your items set to adapt to your fighting style, based on your combat mode.
 
