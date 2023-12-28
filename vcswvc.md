@@ -26,7 +26,7 @@
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/ea0d684b-b9ac-46a5-afaa-d5bed604d396)
 
-**Profile configuration**
+### Profile configuration
 
 > Red and Greens are required to be the same as shown. Yellows and unmarked can be altered as you wish.
 
@@ -39,7 +39,7 @@
 
 2. Open or reopen Orion and check your new configurations.
 
-## Lists setups
+### Lists setups
 Create an ignore list called ‘my_pet_list’. Add each of your pets you want to heal to the list.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/89c87c07-1d17-4e4f-b4fd-47f0eb977b98)
@@ -78,7 +78,7 @@ to the left.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/ab70790f-4bfe-405a-9f45-84f2accf9060)
 
-## Configuring dress code
+### Configuring dress code
 
 VCSWVC can switch your items set to adapt to your fighting style, based on your combat mode.
 
