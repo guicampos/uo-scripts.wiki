@@ -10,7 +10,7 @@ About the system:
 - Velland's Foundry Mark: You can add some new features without the need to code!
 - Intelligent system startup, suspension and shutdown 
 - World save pauses
-- Easy to use voice commands to toggle any individual feature
+- Easy to use ingame voice commands to toggle any individual feature
 - Graphical DPS counter
 - Graphical System Status and feature toggle
 - 4 combat modes with auto dress and configurable ability attack
@@ -30,11 +30,13 @@ About the system:
 
 ## Other Modules
 - Advanced [[Panning System | Gold Panning]] with Spot Marker and Auto Pan
-- Advanced [[Auto Treasure hunting | Treasure hunting]] with 
+- Advanced [[Treasure hunting]] with portable tmap library
 - Pet mode 
-- Easy tame animals
-- Market Scrapper
-- Collections System
+- [[Animal Taming helper]]
+- [[Area Lumber]]
+- Mining helper
+- [[Market Scrapper]]
+- [[Collections System]]
 - In game to discord bot
 - Parallel Auto Bandage friends
 - Poor Man's Master Key
