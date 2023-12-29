@@ -72,11 +72,23 @@ Once you have a runebook full of Large Nuggets spots, rename it **mandatorily **
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/aaf46052-03f7-4f1e-97bf-0c397cd8b798)
 
-* This is mandatory to the next activity.
+**This is mandatory to the next activity.**
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/98d66acc-a13b-4de1-90c6-03e7910bd47b)
 
 (a full runebook with the coordinates annotated on the rune name)
+
+## reset or change the current working runebook 
+
+If you need to reset or change your current runebook being used to mark new spots, you can do: 
+
+tab '**Lists**' > tab '**Objects**', search and remove the ```LargeSpotBook``` object variable from the list.
+
+Doing so makes the system ask you again for the runebook to be used.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/d07c949b-84cd-48f6-8a93-dfe9fb7e79d1) ![image](https://github.com/guicampos/uo-scripts/assets/702055/50cda503-c448-439b-ba8b-5f4eac402653)
+
+
 
 ## API REFERENCE
 
