@@ -11,6 +11,17 @@ This script uses Orion's map reading capabilities to identify the XYZ location o
 
 ## Setup 
 
+### Prerequisites
+
+You'll need: 
+
+- one or more treasure maps inside your backpack
+- a place with a public tmap library (suggestion: NEW'S Guild House)
+- **OR**
+- a personal public tmap library
+
+1 - Choose your tmaps library location. If you have a full set of tmaps library for your self, you can carry it (all 13 books) with yourself and be able to directly travel to a tmap spot 
+
 ## Usage
 
 
