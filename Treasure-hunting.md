@@ -15,11 +15,11 @@ This script uses Orion's map reading capabilities to identify the XYZ location o
 
 You'll need: 
 
+- Your regular tmap hunting shovels, keys, macros, agents and so on.
 - one or more treasure maps inside your backpack
-- A shovel with enough charges
-- a place with a public tmap library (suggestion: NEW'S Guild House)
+- a place with a *felucca* public tmap library (suggestion: NEW'S Guild House)
 
-![image](https://github.com/guicampos/uo-scripts/assets/702055/8266d97e-0356-471d-b84a-500e38513cdd)
+![image](https://github.com/guicampos/uo-scripts/assets/702055/d5d4f315-8977-4c95-8355-ad2a41b9f8e1)
 
 - **OR**
 - a personal public tmap library - **a full tmap library that you carry on your backpack!**
@@ -40,11 +40,7 @@ You'll need:
 
 3 - Run the ```loop_tmap``` and let it running.
 
-4 - If your type of tmap library is set to 'ground', then position yourself near a public *felucca* tmap library.
-
-![image](https://github.com/guicampos/uo-scripts/assets/702055/d5d4f315-8977-4c95-8355-ad2a41b9f8e1)
-
-5 - Get a tmap, of any level of difficulty, and open it by double clicking on it.
+4 - Get a tmap, of any level of difficulty and open it by double clicking on it.
 
 ## Usage
 
