@@ -18,6 +18,9 @@ You'll need:
 - one or more treasure maps inside your backpack
 - A shovel with enough charges
 - a place with a public tmap library (suggestion: NEW'S Guild House)
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/8266d97e-0356-471d-b84a-500e38513cdd)
+
 - **OR**
 - a personal public tmap library - **a full tmap library that you carry on your backpack!**
 
@@ -36,9 +39,6 @@ You'll need:
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/586b7e70-374e-4fb2-b48a-51ea59ee71b9)
 
 3 - Run the ```loop_tmap``` and let it running.
-
-![image](https://github.com/guicampos/uo-scripts/assets/702055/8266d97e-0356-471d-b84a-500e38513cdd)
-
 
 4 - If your type of tmap library is set to 'ground', then position yourself near a public *felucca* tmap library.
 
