@@ -21,7 +21,8 @@ You'll need:
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/d5d4f315-8977-4c95-8355-ad2a41b9f8e1)
 
-- **OR**
+**OR**
+
 - a personal public tmap library - **a full tmap library that you carry on your backpack!**
 
    > If you have a full set of tmaps library (all 13 books) in your backpack, you'll be able to directly travel to a tmap spot from anywhere you are! 
