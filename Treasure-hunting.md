@@ -52,18 +52,34 @@ If you have a full set of tmaps library for your self, you can carry it (all 13 
 As simple as that! Let ```loop_tmap``` running and open a treasure map near a tmap library whenever you want to auto travel to a treasure spot!
 
 
-
-
-
-
-
-
-
-
-
+![image](https://github.com/guicampos/uo-scripts/assets/702055/c9b350ac-0007-4b53-80fc-e699e152a98c)
 
 
 ## Technical Details
+
+### API documentation
+
+```loop_tmap()```
+This function is an infinite loop that runs until the program is stopped. It checks if the map is open and if so, it gets the map’s coordinates readed by a Orion's native feature and tries to correlate the opened coordinate with a tmap runebook location and position.If it finds the spot data, it gets the runebook, opens it and travels to the exact tmap spot found. 
+
+_tmap_get_map_xy()
+This function returns the coordinates of the map that is currently open. 
+
+```_tmap_get_spot_data()```
+This function returns the spot data for the current map. It splits the string at ‘;’ so every number,number:number is one different line. Then, it splits the line at ‘:’ so every number:number is a field (position 0) and number (position 1) is another field. This way, this line 961,506:1 will be: [‘961,506’,1] - where - element [0] is x,y and element [1] is the map_number. 
+
+
+```_tmap_get_book_data(map_number)```
+This function returns the runebook data for a given map number. For example, it will open the correct runebook for the tmap 25.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/256cb18f-287c-4387-8be0-cb0a585fc25e)
+
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/6babcfa6-f6a9-4230-b825-60591cb69345)
+
+```_tmap_check_spot_area(spot_xy, map_xy)```
+This function checks if the spot area is within the map area. It splits the spot_xy and map_xy strings and converts them to integers. Then, it checks if the map coordinates are within 3 units of the spot coordinates. If so, it returns true. Otherwise, it returns false.
+
 ### tmap mapping
 
 Here is the complete mapping if one wants to use it elsewhere (you can also see this on tmaps_lib.oajs)
@@ -93,7 +109,3 @@ var tmaps_coordinates_xy_position= '961,506:1;1162,189:2;1315,317:3;1469,230:4;1
 4506,3226:187;4495,3240:188;4643,3371:189;4694,3484:190;3477,2761:191;3426,2723:192;3418,2675:193;3533,2471:194;3511,2421:195;3568,2402:196;
 3702,2825:197;3594,2826:198;3557,2820:199;3541,2784:200'
 ```
-
-
-### API documentation
-
