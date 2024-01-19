@@ -1,4 +1,9 @@
-# Velland's Treasure Hunting 
+# Velland's Treasure Hunting
+
+> _**DISCLAIMER**_: "_**Please no unattended crafting, fishing, panning, resource gathering or killing mobs afk for ANY reason. If you are caught afk macroing resources, you will lose all gains and gear, zero tolerance policy.**_" 
+
+> _**I DO NOT SUPPORT NOR ENCOURAGE AFK MACROING. ALWAYS FOLLOW THE SHARD RULES.**_
+
 
 Treasure hunting in ultima online was a nice creative and exciting challenge at the time it was created, when people needed to discover the spots with treasures from their maps using a sextant, geography hints, social networking, inteligente and other amazing tools available at that time.
 
