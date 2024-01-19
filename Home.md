@@ -30,8 +30,8 @@ About the system:
 - +100 functions included so you can write your own scripts.
 
 ## Other Modules
-- Advanced [[Panning System | Gold Panning]] with Spot Marker and Auto Pan
-- Advanced [[Treasure hunting]] with portable tmap library
+- Advanced [[Panning System | Gold Panning]] with Large Nuggets Search and Auto Recalling Panning
+- Advanced [[Treasure hunting]] Helper
 - Pet mode 
 - [[Animal Taming helper]]
 - [[Area Lumber]]
