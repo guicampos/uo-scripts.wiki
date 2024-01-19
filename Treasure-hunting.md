@@ -14,6 +14,8 @@ This system aims to automate the most boring and least inclusive part of treasur
 This script uses Orion's map reading capabilities to identify the XYZ location of the treasure spot from an opened map gump. But this isn't the most important aspect of this solution. The most important aspect of this system, and a secret that I have mapped manually, handmade, was the correlation between the coordinates (X,Y) of a treasure point in the game with the number of a tmap number on a tmap runebook from a public rune library. For example, I manually mapped (there are 200 spots!) that the tmap 56 is located at coordinates 468,2087 of the game. And that's how it was possible to automate the trip to a specific tmap, without the need to see on the map of the uo stratics where you should go.
 
 
+* This system will only identify **felluca tmap locations**!
+
 ## Setup 
 
 ### Prerequisites
@@ -22,7 +24,7 @@ You'll need:
 
 - Your regular tmap hunting shovels, keys, macros, agents and so on.
 - one or more treasure maps inside your backpack
-- a place with a *felucca* public tmap library (suggestion: NEW'S Guild House)
+- a place with a **felucca** public tmap library (suggestion: NEW'S Guild House)
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/d5d4f315-8977-4c95-8355-ad2a41b9f8e1)
 
