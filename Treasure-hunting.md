@@ -55,7 +55,8 @@ You'll need:
 As simple as that! Let ```loop_tmap``` running and open a treasure map near a tmap library whenever you want to auto travel to a treasure spot!
 
 
-![image](https://github.com/guicampos/uo-scripts/assets/702055/c9b350ac-0007-4b53-80fc-e699e152a98c)
+![image](https://github.com/guicampos/uo-scripts/assets/702055/abd28da6-bbf0-4754-ab80-0b8b55ce16d1)
+
 
 
 ## Technical Details
