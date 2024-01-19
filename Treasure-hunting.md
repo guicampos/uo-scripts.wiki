@@ -25,11 +25,21 @@ You'll need:
 
 **Setup**
 
-1 - Create a 'Fast Call Gump' from Orion's Script tab, calling the function ```loop_tmap``` 
+If you have a full set of tmaps library for your self, you can carry it (all 13 books) with yourself and be able to directly travel to a tmap spot 
 
 1 - Open the script ```tmaps.oajs``` and choose your tmap library type: 'backpack' or 'ground'.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/cb391ff5-a917-436c-8bb8-3699942d5fb0)
+
+1 - Create a 'Fast Call Gump' from Orion's Script tab, calling the function ```loop_tmap```.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/586b7e70-374e-4fb2-b48a-51ea59ee71b9)
+
+
+2 - Run the ```loop_tmap``` and let it running.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/8266d97e-0356-471d-b84a-500e38513cdd)
+
 
 2 - If your type of tmap library is set to 'ground', then position yourself near a public *felucca* tmap library.
 
@@ -37,23 +47,9 @@ You'll need:
 
 3 - Get a tmap, of any level of difficulty, and open it by double clicking on it.
 
-Choose your tmaps library location. If you have a full set of tmaps library for your self, you can carry it (all 13 books) with yourself and be able to directly travel to a tmap spot 
-
 ## Usage
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+As simple as that! Let ```loop_tmap``` running and open a treasure map near a tmap library whenever you want to auto travel to a treasure spot!
 
 
 
