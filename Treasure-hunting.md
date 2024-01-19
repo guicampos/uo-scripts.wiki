@@ -16,11 +16,28 @@ This script uses Orion's map reading capabilities to identify the XYZ location o
 You'll need: 
 
 - one or more treasure maps inside your backpack
+- A shovel with enough charges
 - a place with a public tmap library (suggestion: NEW'S Guild House)
 - **OR**
-- a personal public tmap library
+- a personal public tmap library - **a full tmap library that you carry on your backpack!**
 
-1 - Choose your tmaps library location. If you have a full set of tmaps library for your self, you can carry it (all 13 books) with yourself and be able to directly travel to a tmap spot 
+![image](https://github.com/guicampos/uo-scripts/assets/702055/4ace6cee-5cef-4d0f-8336-7eeeed2acd2e)
+
+**Setup**
+
+1 - Create a 'Fast Call Gump' from Orion's Script tab, calling the function ```loop_tmap``` 
+
+1 - Open the script ```tmaps.oajs``` and choose your tmap library type: 'backpack' or 'ground'.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/cb391ff5-a917-436c-8bb8-3699942d5fb0)
+
+2 - If your type of tmap library is set to 'ground', then position yourself near a public *felucca* tmap library.
+
+![image](https://github.com/guicampos/uo-scripts/assets/702055/d5d4f315-8977-4c95-8355-ad2a41b9f8e1)
+
+3 - Get a tmap, of any level of difficulty, and open it by double clicking on it.
+
+Choose your tmaps library location. If you have a full set of tmaps library for your self, you can carry it (all 13 books) with yourself and be able to directly travel to a tmap spot 
 
 ## Usage
 
@@ -81,4 +98,6 @@ var spots_list_string = '961,506:1;1162,189:2;1315,317:3;1469,230:4;1504,364:5;2
 3702,2825:197;3594,2826:198;3557,2820:199;3541,2784:200'
 ```
 
+
+### API documentation
 
