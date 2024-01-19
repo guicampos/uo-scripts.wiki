@@ -21,31 +21,30 @@ You'll need:
 - **OR**
 - a personal public tmap library - **a full tmap library that you carry on your backpack!**
 
+   > If you have a full set of tmaps library (all 13 books) in your backpack, you'll be able to directly travel to a tmap spot from anywhere you are! 
+
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/4ace6cee-5cef-4d0f-8336-7eeeed2acd2e)
 
 **Setup**
 
-If you have a full set of tmaps library for your self, you can carry it (all 13 books) with yourself and be able to directly travel to a tmap spot 
-
-1 - Open the script ```tmaps.oajs``` and choose your tmap library type: 'backpack' or 'ground'.
+1 - Open the script ```tmaps.oajs``` and choose your **tmap library type**: 'backpack' or 'ground'.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/cb391ff5-a917-436c-8bb8-3699942d5fb0)
 
-1 - Create a 'Fast Call Gump' from Orion's Script tab, calling the function ```loop_tmap```.
+2 - Create a 'Fast Call Gump' from Orion's Script tab, calling the function ```loop_tmap```.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/586b7e70-374e-4fb2-b48a-51ea59ee71b9)
 
-
-2 - Run the ```loop_tmap``` and let it running.
+3 - Run the ```loop_tmap``` and let it running.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/8266d97e-0356-471d-b84a-500e38513cdd)
 
 
-2 - If your type of tmap library is set to 'ground', then position yourself near a public *felucca* tmap library.
+4 - If your type of tmap library is set to 'ground', then position yourself near a public *felucca* tmap library.
 
 ![image](https://github.com/guicampos/uo-scripts/assets/702055/d5d4f315-8977-4c95-8355-ad2a41b9f8e1)
 
-3 - Get a tmap, of any level of difficulty, and open it by double clicking on it.
+5 - Get a tmap, of any level of difficulty, and open it by double clicking on it.
 
 ## Usage
 
