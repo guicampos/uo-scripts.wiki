@@ -65,7 +65,7 @@ As simple as that! Let ```loop_tmap``` running and open a treasure map near a tm
 ```loop_tmap()```
 This function is an infinite loop that runs until the program is stopped. It checks if the map is open and if so, it gets the map’s coordinates readed by a Orion's native feature and tries to correlate the opened coordinate with a tmap runebook location and position.If it finds the spot data, it gets the runebook, opens it and travels to the exact tmap spot found. 
 
-_tmap_get_map_xy()
+```_tmap_get_map_xy()```
 This function returns the coordinates of the map that is currently open. 
 
 ```_tmap_get_spot_data()```
